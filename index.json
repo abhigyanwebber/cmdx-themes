@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-05-27",
+  "themes": [
+    {
+      "name": "synthwave",
+      "author": "abhigyanwebber",
+      "description": "Purple and pink synthwave aesthetic",
+      "version": "1.0.0",
+      "tags": ["dark", "colorful", "retro", "synthwave"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/synthwave.json"
+    },
+    {
+      "name": "ocean",
+      "author": "abhigyanwebber",
+      "description": "Deep ocean blues and teals",
+      "version": "1.0.0",
+      "tags": ["dark", "blue", "calm", "minimal"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/ocean.json"
+    },
+    {
+      "name": "forest",
+      "author": "abhigyanwebber",
+      "description": "Earthy greens and warm browns",
+      "version": "1.0.0",
+      "tags": ["dark", "green", "nature", "calm"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/forest.json"
+    }
+  ]
+}

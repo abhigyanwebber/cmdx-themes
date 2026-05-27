@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "name": "forest",
+    "version": "1.0.0",
+    "author": "abhigyanwebber",
+    "description": "Earthy greens and warm browns"
+  },
+  "colors": {
+    "primary":    "#52B788",
+    "secondary":  "#40916C",
+    "background": "#1B2D1E",
+    "foreground": "#D8F3DC",
+    "accent":     "#95D5B2",
+    "error":      "#FF6B6B",
+    "success":    "#74C69D",
+    "warning":    "#F4A261",
+    "muted":      "#2D4A32"
+  },
+  "prompt": {
+    "symbol": "❯",
+    "separator": "›",
+    "style": "single",
+    "segments": ["directory", "git"],
+    "format": "{dir} {git} {symbol} "
+  },
+  "loader": {
+    "frames": ["🌿","🌱","🌿","🍃","🌿","🌱"],
+    "interval_ms": 200,
+    "color": "primary"
+  },
+  "progress_bar": {
+    "filled": "█",
+    "empty":  "░",
+    "width":  40,
+    "color":  "primary"
+  },
+  "cursor": {
+    "style": "bar",
+    "blink": false,
+    "color": "primary"
+  },
+  "borders": {
+    "style": "rounded",
+    "chars": {
+      "top_left":     "╭",
+      "top_right":    "╮",
+      "bottom_left":  "╰",
+      "bottom_right": "╯",
+      "horizontal":   "─",
+      "vertical":     "│"
+    }
+  },
+  "banner": {
+    "enabled": true,
+    "text":    "INTO THE FOREST // {user}",
+    "style":   "plain",
+    "color":   "primary"
+  },
+  "graphics": {
+    "gradient": {
+      "enabled": true,
+      "from": "#52B788",
+      "to": "#40916C",
+      "direction": "horizontal"
+    },
+    "divider": {
+      "style": "dots",
+      "color": "#52B788"
+    },
+    "effects": {
+      "banner": "none",
+      "prompt": "none"
+    },
+    "icons": {
+      "enabled": true,
+      "directory": "󰉋",
+      "git_branch": "",
+      "error": "",
+      "success": "",
+      "time": ""
+    }
+  }
+}
