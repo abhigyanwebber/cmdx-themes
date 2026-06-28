@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "name": "golden-hour",
+    "version": "1.0.0",
+    "author": "abhigyanwebber",
+    "description": "Warm golds and ambers of the magic hour"
+  },
+  "colors": {
+    "primary":    "#FFD60A",
+    "secondary":  "#FFC300",
+    "background": "#1A1200",
+    "foreground": "#FFF8E1",
+    "accent":     "#FFB700",
+    "error":      "#FF4444",
+    "success":    "#00BB77",
+    "warning":    "#FF8800",
+    "muted":      "#4A3800"
+  },
+  "prompt": {
+    "symbol": "❯",
+    "separator": "›",
+    "style": "single",
+    "segments": ["directory", "git"],
+    "format": "{dir} {git} {symbol} "
+  },
+  "loader": {
+    "frames": ["◐","◓","◑","◒"],
+    "interval_ms": 100,
+    "color": "primary"
+  },
+  "progress_bar": {
+    "filled": "█",
+    "empty":  "░",
+    "width":  40,
+    "color":  "primary"
+  },
+  "cursor": {
+    "style": "block",
+    "blink": true,
+    "color": "primary"
+  },
+  "borders": {
+    "style": "rounded",
+    "chars": {
+      "top_left": "╭", "top_right": "╮",
+      "bottom_left": "╰", "bottom_right": "╯",
+      "horizontal": "─", "vertical": "│"
+    }
+  },
+  "banner": {
+    "enabled": true,
+    "text": "GOLDEN HOUR // {user}",
+    "style": "plain",
+    "color": "primary"
+  },
+  "graphics": {
+    "gradient": { "enabled": true, "from": "#FFD60A", "to": "#FF8800", "direction": "horizontal" },
+    "divider": { "style": "stars", "color": "#FFD60A" },
+    "effects": { "banner": "neon", "prompt": "none" },
+    "icons": { "enabled": true, "directory": "󰉋", "git_branch": "", "error": "", "success": "", "time": "" }
+  }
+}

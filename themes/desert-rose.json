@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "name": "desert-rose",
+    "version": "1.0.0",
+    "author": "abhigyanwebber",
+    "description": "Dusty roses and warm terracottas of the desert"
+  },
+  "colors": {
+    "primary":    "#E07A5F",
+    "secondary":  "#C1666B",
+    "background": "#1A0F0F",
+    "foreground": "#F2E9E4",
+    "accent":     "#F2CC8F",
+    "error":      "#FF4444",
+    "success":    "#81B29A",
+    "warning":    "#F4A261",
+    "muted":      "#3D1F1F"
+  },
+  "prompt": {
+    "symbol": "❯",
+    "separator": "›",
+    "style": "single",
+    "segments": ["directory", "git"],
+    "format": "{dir} {git} {symbol} "
+  },
+  "loader": {
+    "frames": ["◐","◓","◑","◒"],
+    "interval_ms": 120,
+    "color": "primary"
+  },
+  "progress_bar": {
+    "filled": "▓",
+    "empty":  "░",
+    "width":  40,
+    "color":  "primary"
+  },
+  "cursor": {
+    "style": "bar",
+    "blink": true,
+    "color": "primary"
+  },
+  "borders": {
+    "style": "rounded",
+    "chars": {
+      "top_left": "╭", "top_right": "╮",
+      "bottom_left": "╰", "bottom_right": "╯",
+      "horizontal": "─", "vertical": "│"
+    }
+  },
+  "banner": {
+    "enabled": true,
+    "text": "DESERT ROSE // {user}",
+    "style": "plain",
+    "color": "accent"
+  },
+  "graphics": {
+    "gradient": { "enabled": true, "from": "#E07A5F", "to": "#C1666B", "direction": "horizontal" },
+    "divider": { "style": "dots", "color": "#E07A5F" },
+    "effects": { "banner": "none", "prompt": "none" },
+    "icons": { "enabled": true, "directory": "󰉋", "git_branch": "", "error": "", "success": "", "time": "" }
+  }
+}

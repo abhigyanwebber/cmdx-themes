@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "name": "modern-minimalist",
+    "version": "1.0.0",
+    "author": "abhigyanwebber",
+    "description": "Clean whites and grays with sharp precision"
+  },
+  "colors": {
+    "primary":    "#E0E0E0",
+    "secondary":  "#BDBDBD",
+    "background": "#121212",
+    "foreground": "#F5F5F5",
+    "accent":     "#FFFFFF",
+    "error":      "#EF5350",
+    "success":    "#66BB6A",
+    "warning":    "#FFA726",
+    "muted":      "#424242"
+  },
+  "prompt": {
+    "symbol": "→",
+    "separator": " ",
+    "style": "single",
+    "segments": ["directory"],
+    "format": "{dir} {symbol} "
+  },
+  "loader": {
+    "frames": ["-","\\","|","/"],
+    "interval_ms": 120,
+    "color": "muted"
+  },
+  "progress_bar": {
+    "filled": "█",
+    "empty":  "░",
+    "width":  30,
+    "color":  "primary"
+  },
+  "cursor": {
+    "style": "bar",
+    "blink": false,
+    "color": "primary"
+  },
+  "borders": {
+    "style": "rounded",
+    "chars": {
+      "top_left": "╭", "top_right": "╮",
+      "bottom_left": "╰", "bottom_right": "╯",
+      "horizontal": "─", "vertical": "│"
+    }
+  },
+  "banner": {
+    "enabled": false,
+    "text": "",
+    "style": "plain",
+    "color": "muted"
+  },
+  "graphics": {
+    "gradient": { "enabled": false, "from": "#E0E0E0", "to": "#424242", "direction": "horizontal" },
+    "divider": { "style": "line", "color": "#424242" },
+    "effects": { "banner": "none", "prompt": "none" },
+    "icons": { "enabled": false, "directory": "", "git_branch": "", "error": "x", "success": "✓", "time": "" }
+  }
+}

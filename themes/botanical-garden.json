@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "name": "botanical-garden",
+    "version": "1.0.0",
+    "author": "abhigyanwebber",
+    "description": "Rich botanical greens with floral accents"
+  },
+  "colors": {
+    "primary":    "#4CAF50",
+    "secondary":  "#2E7D32",
+    "background": "#0D1F0D",
+    "foreground": "#E8F5E9",
+    "accent":     "#F06292",
+    "error":      "#EF5350",
+    "success":    "#66BB6A",
+    "warning":    "#FFA726",
+    "muted":      "#1B3A1B"
+  },
+  "prompt": {
+    "symbol": "❯",
+    "separator": "›",
+    "style": "single",
+    "segments": ["directory", "git"],
+    "format": "{dir} {git} {symbol} "
+  },
+  "loader": {
+    "frames": ["⠋","⠙","⠹","⠸","⠼","⠴","⠦","⠧","⠇","⠏"],
+    "interval_ms": 100,
+    "color": "primary"
+  },
+  "progress_bar": {
+    "filled": "█",
+    "empty":  "░",
+    "width":  40,
+    "color":  "primary"
+  },
+  "cursor": {
+    "style": "bar",
+    "blink": false,
+    "color": "accent"
+  },
+  "borders": {
+    "style": "rounded",
+    "chars": {
+      "top_left": "╭", "top_right": "╮",
+      "bottom_left": "╰", "bottom_right": "╯",
+      "horizontal": "─", "vertical": "│"
+    }
+  },
+  "banner": {
+    "enabled": true,
+    "text": "BOTANICAL GARDEN // {user}",
+    "style": "plain",
+    "color": "accent"
+  },
+  "graphics": {
+    "gradient": { "enabled": true, "from": "#4CAF50", "to": "#F06292", "direction": "horizontal" },
+    "divider": { "style": "dots", "color": "#4CAF50" },
+    "effects": { "banner": "none", "prompt": "none" },
+    "icons": { "enabled": true, "directory": "󰉋", "git_branch": "", "error": "", "success": "", "time": "" }
+  }
+}

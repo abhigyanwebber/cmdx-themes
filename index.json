@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-05-27",
+  "updated_at": "2026-06-28",
   "themes": [
     {
       "name": "synthwave",
@@ -24,6 +24,86 @@
       "version": "1.0.0",
       "tags": ["dark", "green", "nature", "calm"],
       "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/forest.json"
+    },
+    {
+      "name": "ocean-depths",
+      "author": "abhigyanwebber",
+      "description": "Deep ocean blues with bioluminescent accents",
+      "version": "1.0.0",
+      "tags": ["dark", "blue", "ocean", "calm"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/ocean-depths.json"
+    },
+    {
+      "name": "sunset-boulevard",
+      "author": "abhigyanwebber",
+      "description": "Warm sunset oranges and deep purples",
+      "version": "1.0.0",
+      "tags": ["dark", "warm", "orange", "purple"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/sunset-boulevard.json"
+    },
+    {
+      "name": "forest-canopy",
+      "author": "abhigyanwebber",
+      "description": "Lush forest greens with dappled light",
+      "version": "1.0.0",
+      "tags": ["dark", "green", "nature", "calm"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/forest-canopy.json"
+    },
+    {
+      "name": "modern-minimalist",
+      "author": "abhigyanwebber",
+      "description": "Clean whites and grays with sharp precision",
+      "version": "1.0.0",
+      "tags": ["minimal", "dark", "monochrome", "clean"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/modern-minimalist.json"
+    },
+    {
+      "name": "golden-hour",
+      "author": "abhigyanwebber",
+      "description": "Warm golds and ambers of the magic hour",
+      "version": "1.0.0",
+      "tags": ["dark", "warm", "gold", "elegant"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/golden-hour.json"
+    },
+    {
+      "name": "arctic-frost",
+      "author": "abhigyanwebber",
+      "description": "Icy blues and crisp whites of the arctic",
+      "version": "1.0.0",
+      "tags": ["dark", "blue", "cool", "minimal"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/arctic-frost.json"
+    },
+    {
+      "name": "desert-rose",
+      "author": "abhigyanwebber",
+      "description": "Dusty roses and warm terracottas of the desert",
+      "version": "1.0.0",
+      "tags": ["dark", "warm", "pink", "earthy"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/desert-rose.json"
+    },
+    {
+      "name": "tech-innovation",
+      "author": "abhigyanwebber",
+      "description": "Electric blues and silicon greens of the tech world",
+      "version": "1.0.0",
+      "tags": ["dark", "blue", "tech", "colorful"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/tech-innovation.json"
+    },
+    {
+      "name": "botanical-garden",
+      "author": "abhigyanwebber",
+      "description": "Rich botanical greens with floral accents",
+      "version": "1.0.0",
+      "tags": ["dark", "green", "nature", "colorful"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/botanical-garden.json"
+    },
+    {
+      "name": "midnight-galaxy",
+      "author": "abhigyanwebber",
+      "description": "Deep space purples and cosmic star whites",
+      "version": "1.0.0",
+      "tags": ["dark", "purple", "space", "elegant"],
+      "url": "https://raw.githubusercontent.com/abhigyanwebber/cmdX-themes/main/themes/midnight-galaxy.json"
     }
   ]
 }

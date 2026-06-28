@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "name": "tech-innovation",
+    "version": "1.0.0",
+    "author": "abhigyanwebber",
+    "description": "Electric blues and silicon greens of the tech world"
+  },
+  "colors": {
+    "primary":    "#00F5FF",
+    "secondary":  "#0080FF",
+    "background": "#050A14",
+    "foreground": "#E0F7FF",
+    "accent":     "#00FF88",
+    "error":      "#FF4444",
+    "success":    "#00FF88",
+    "warning":    "#FFB700",
+    "muted":      "#0A1929"
+  },
+  "prompt": {
+    "symbol": "▶",
+    "separator": "›",
+    "style": "multiline",
+    "segments": ["user", "directory", "git", "time"],
+    "format": "{user} @ {dir} {git}\n{symbol} "
+  },
+  "loader": {
+    "frames": ["⠋","⠙","⠹","⠸","⠼","⠴","⠦","⠧","⠇","⠏"],
+    "interval_ms": 60,
+    "color": "primary"
+  },
+  "progress_bar": {
+    "filled": "█",
+    "empty":  "░",
+    "width":  50,
+    "color":  "primary"
+  },
+  "cursor": {
+    "style": "block",
+    "blink": true,
+    "color": "accent"
+  },
+  "borders": {
+    "style": "sharp",
+    "chars": {
+      "top_left": "┌", "top_right": "┐",
+      "bottom_left": "└", "bottom_right": "┘",
+      "horizontal": "─", "vertical": "│"
+    }
+  },
+  "banner": {
+    "enabled": true,
+    "text": "TECH INNOVATION // {user}",
+    "style": "plain",
+    "color": "primary"
+  },
+  "graphics": {
+    "gradient": { "enabled": true, "from": "#00F5FF", "to": "#0080FF", "direction": "horizontal" },
+    "divider": { "style": "zigzag", "color": "#00F5FF" },
+    "effects": { "banner": "glitch", "prompt": "none" },
+    "icons": { "enabled": true, "directory": "󰉋", "git_branch": "", "error": "", "success": "", "time": "" }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "name": "arctic-frost",
+    "version": "1.0.0",
+    "author": "abhigyanwebber",
+    "description": "Icy blues and crisp whites of the arctic"
+  },
+  "colors": {
+    "primary":    "#A8DADC",
+    "secondary":  "#457B9D",
+    "background": "#0A1628",
+    "foreground": "#E8F4F8",
+    "accent":     "#E0FBFC",
+    "error":      "#E63946",
+    "success":    "#80ED99",
+    "warning":    "#FFBE0B",
+    "muted":      "#1D3557"
+  },
+  "prompt": {
+    "symbol": "❯",
+    "separator": "›",
+    "style": "single",
+    "segments": ["directory", "git"],
+    "format": "{dir} {git} {symbol} "
+  },
+  "loader": {
+    "frames": ["⠋","⠙","⠹","⠸","⠼","⠴","⠦","⠧","⠇","⠏"],
+    "interval_ms": 80,
+    "color": "primary"
+  },
+  "progress_bar": {
+    "filled": "█",
+    "empty":  "░",
+    "width":  40,
+    "color":  "primary"
+  },
+  "cursor": {
+    "style": "bar",
+    "blink": true,
+    "color": "accent"
+  },
+  "borders": {
+    "style": "rounded",
+    "chars": {
+      "top_left": "╭", "top_right": "╮",
+      "bottom_left": "╰", "bottom_right": "╯",
+      "horizontal": "─", "vertical": "│"
+    }
+  },
+  "banner": {
+    "enabled": true,
+    "text": "ARCTIC FROST // {user}",
+    "style": "plain",
+    "color": "primary"
+  },
+  "graphics": {
+    "gradient": { "enabled": true, "from": "#E0FBFC", "to": "#457B9D", "direction": "horizontal" },
+    "divider": { "style": "line", "color": "#A8DADC" },
+    "effects": { "banner": "neon", "prompt": "none" },
+    "icons": { "enabled": true, "directory": "󰉋", "git_branch": "", "error": "", "success": "", "time": "" }
+  }
+}

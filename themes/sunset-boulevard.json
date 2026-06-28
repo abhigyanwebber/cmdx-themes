@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "name": "sunset-boulevard",
+    "version": "1.0.0",
+    "author": "abhigyanwebber",
+    "description": "Warm sunset oranges and deep purples"
+  },
+  "colors": {
+    "primary":    "#FF6B35",
+    "secondary":  "#F7931E",
+    "background": "#1A0A2E",
+    "foreground": "#FFE8D6",
+    "accent":     "#FF9F1C",
+    "error":      "#FF4444",
+    "success":    "#06D6A0",
+    "warning":    "#FFD166",
+    "muted":      "#4A1942"
+  },
+  "prompt": {
+    "symbol": "❯",
+    "separator": "›",
+    "style": "single",
+    "segments": ["directory", "git"],
+    "format": "{dir} {git} {symbol} "
+  },
+  "loader": {
+    "frames": ["◐","◓","◑","◒"],
+    "interval_ms": 100,
+    "color": "primary"
+  },
+  "progress_bar": {
+    "filled": "▓",
+    "empty":  "░",
+    "width":  40,
+    "color":  "primary"
+  },
+  "cursor": {
+    "style": "bar",
+    "blink": true,
+    "color": "accent"
+  },
+  "borders": {
+    "style": "rounded",
+    "chars": {
+      "top_left": "╭", "top_right": "╮",
+      "bottom_left": "╰", "bottom_right": "╯",
+      "horizontal": "─", "vertical": "│"
+    }
+  },
+  "banner": {
+    "enabled": true,
+    "text": "SUNSET BOULEVARD // {user}",
+    "style": "plain",
+    "color": "accent"
+  },
+  "graphics": {
+    "gradient": { "enabled": true, "from": "#FF6B35", "to": "#F7931E", "direction": "horizontal" },
+    "divider": { "style": "wave", "color": "#FF6B35" },
+    "effects": { "banner": "neon", "prompt": "none" },
+    "icons": { "enabled": true, "directory": "󰉋", "git_branch": "", "error": "", "success": "", "time": "" }
+  }
+}
